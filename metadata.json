@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Remix: Remix: Town Vibe",
+  "description": "A hyper-local social feed for neighbors and community members to share local event updates, stories, photos, and video links uploading images or video and tamil songs collection \n adding friend request and speak audio call and video call\nseparate chat box input chat and audio call and video call and voice note",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
